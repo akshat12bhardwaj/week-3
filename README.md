@@ -1,5 +1,21 @@
 # Week 3 – JavaScript DOM & Interactivity
 
+[Browse the full learning roadmap](https://github.com/akshat12bhardwaj/week-1-).
+
+
+## Week 3 project index
+
+| Exercise | What it demonstrates |
+| --- | --- |
+| [Theme toggle](./prj-1/index.html) | Switches visual themes by toggling classes. |
+| [Interactive image gallery](./prj-2/index.html) | Updates the displayed image in response to interaction. |
+| [FAQ accordion](./prj-3/index.html) | Expands and collapses answer panels with browser events. |
+| [Scroll-responsive navigation](./prj-4/index.html) | Updates navigation classes as the page scrolls. |
+
+Download or clone this week's repository and open the linked HTML file in a browser. Use a local static server if a browser restricts loading an asset.
+
+## Original learning notes
+
 This week focuses on building interactive web applications using JavaScript. The goal is to strengthen core JavaScript concepts by working with the DOM, handling user events, updating content dynamically, and creating responsive user interfaces.
 
 ## Topics Covered
